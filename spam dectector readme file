@@ -1,0 +1,23 @@
+# 🕵️ Scam Message Detective
+
+A lightweight, interactive web application built with **Python** and **Streamlit** that scans suspicious SMS, WhatsApp, or email messages for common scam and phishing indicators.
+
+## ✨ Features
+- **Multi-Category Scanning:** Analyzes text across 5 high-risk scam categories:
+  - **Personal Information** (`otp`, `password`, `pin`)
+  - **Money Requests** (`send money`, `receive money`)
+  - **Suspicious Links** (`bit.ly`, `tinyurl`, `http://`)
+  - **Urgency & Pressure** (`act now`, `urgent`, `click now`, `account blocked`)
+  - **Fake Prizes** (`you won`, `claim your prize`, `free prize`)
+- **Risk-Level Alerts:** Categorizes messages into **High Alert**, **Suspicious**, or **All Clear** based on the total number of detected clues.
+- **Clue Breakdown:** Displays an expandable list showing the exact keywords and categories that triggered the warning.
+
+## 🛠️ Tech Stack
+- **Language:** Python 3
+- **Framework:** Streamlit
+
+## 📂 Project Structure
+```text
+├── app.py              # Main Streamlit application
+├── requirements.txt    # Python dependencies
+└── README.md           # Project documentation
